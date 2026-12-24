@@ -21,6 +21,6 @@ The models are weakest exactly where the stakes are highest. Two tracks, sixteen
 
 A live shot-quality model runs on the key pages. Toggle features - distance, angle, body part, defender pressure, keeper position - and watch the held-out accuracy climb from 50% to 83% with the gap to the fitted number holding steady at two points. The sixth toggle is shooter reputation: the fitted number jumps to 96% and the held-out number falls to 77%, opening the gap to nineteen. Report one number and you would have shipped it.
 
-Taught from the public sports-analytics evidence base: shot-quality modelling and tracking-data research, and the systematic reviews of machine-learning injury-risk prediction, which range from AUC 0.52 to 0.87 and conclude that outputs are supportive information only, never used in isolation for selection or return-to-play decisions. Medical, welfare and data-protection content is orientation, not medical or legal advice. choosing strategy is out of scope.
+Taught from the public sports-analytics evidence base: shot-quality modelling and tracking-data research, and the systematic reviews of machine-learning injury-risk prediction, which range from AUC 0.52 to 0.87 and conclude that outputs are supportive information only, never used in isolation for selection or return-to-play decisions. Medical, welfare and data-protection content is orientation, not medical or legal advice.
 
 by Phoebe Fu

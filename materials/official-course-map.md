@@ -89,7 +89,7 @@ WENT IN. With all five features on, the model says 0.03 and is right; with reput
 | a2 The data estate of a club | Event, tracking, wearable, medical, video and ticketing data - who owns each, who may see it | ✓ |
 | a3 Recruitment and valuation | Models versus scouts, what xG-style metrics do and do not tell you, bias, the transfer market | ✓ |
 | a4 Athlete welfare and data rights | Medical data, consent, player representation, GDPR/PDPA, and why ML must not decide selection | ✓ |
-| a5 Fans, commercial and integrity | Ticketing, pricing, content, and the choosing-integrity rails around any predictive output | ✓ |
+| a5 Fans, commercial and integrity | Ticketing, pricing, content, and the match-integrity rails around any predictive output | ✓ |
 | a6 Building the analytics function | Staffing, coach adoption, the one-slide rule, and proving value without overclaiming | ✓ |
 
 ### Analyst track (b1-b10) - performance analysts, coaches, data staff
@@ -111,7 +111,7 @@ WENT IN. With all five features on, the model says 0.03 and is right; with reput
 
 - Medical advice, return-to-play protocols, or anything a clinician owns.
 - Legal advice on athlete data, employment or transfer regulation.
-- choosing strategy of any kind. Integrity rails are covered; wagering is not.
+- Integrity policy beyond the rails in a5 and b9.
 - Building production data infrastructure - that is the deng bucket.
 - Sport-specific coaching methodology. The worked examples use football because the public
   evidence base is deepest there; the pattern transfers.
